@@ -11,6 +11,6 @@ I love Tunvin so boking much. they're my obssesssionnzzz.
 
 
 Also i like listening to Snafu and Weirdo girl. go listen to them at YouTube, Spotify and/or SoundCloud.
-<img width="200" height="200" alt="ab67616d0000b2735cb79645989e5545778c58bb" src="https://github.com/user-attachments/assets/76205f4b-7066-42d0-a315-9de5787a7bf8" />
-<img width="200" height="200" alt="ab67616d00001e02e5384596c80fb49b591094d3" src="https://github.com/user-attachments/assets/3a40f0fc-ef97-4f26-86ea-c8ca23fef666" />
-<img width="200" height="200" alt="ab67616d00001e02ce83fdcbe2e7e58fe9513e0d" src="https://github.com/user-attachments/assets/7b4b6ce1-d308-4aad-884f-a3fd39c4d67c" />
+<img width="300" height="300" alt="ab67616d0000b2735cb79645989e5545778c58bb" src="https://github.com/user-attachments/assets/76205f4b-7066-42d0-a315-9de5787a7bf8" />
+<img width="300" height="300" alt="ab67616d00001e02e5384596c80fb49b591094d3" src="https://github.com/user-attachments/assets/3a40f0fc-ef97-4f26-86ea-c8ca23fef666" />
+<img width="300" height="300" alt="ab67616d00001e02ce83fdcbe2e7e58fe9513e0d" src="https://github.com/user-attachments/assets/7b4b6ce1-d308-4aad-884f-a3fd39c4d67c" />
